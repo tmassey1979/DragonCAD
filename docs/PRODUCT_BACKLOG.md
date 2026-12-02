@@ -88,11 +88,18 @@ A story is done only when:
 | DC-27 | Documentation, onboarding, and learning | P1 | DC-01 |
 | DC-28 | Release engineering, packaging, and support | P0 | DC-01 |\n| DC-29 | Git-native history and collaboration | P0 | DC-02, DC-03 |\n| DC-30 | Component library, EAGLE migration, and lifecycle intelligence | P0 | DC-02, DC-03, DC-04, DC-14 |
 | DC-31 | Shared interaction system and desktop workflow foundations | P0 | DC-01, DC-02, DC-03, DC-29 |
+| DC-32 | Schematic capture detailed workflows | P0 | DC-04, DC-05, DC-06, DC-30, DC-31 |
+| DC-33 | PCB layout, routing, and physical design | P0 | DC-07, DC-08, DC-09, DC-30, DC-31, DC-32 |
+| DC-34 | Integrated IDE, firmware, and hardware bring-up | P1 | DC-13, DC-29, DC-30, DC-31 |
 
 ---
 
-## 4. Detailed user stories\n\nThe initial DC-01 through DC-28 story baseline is supplemented by dedicated epic documents. The current detailed story set includes DC-001–DC-259, DC-260–DC-299 (DC-29), and DC-300–DC-379 (DC-30), and DC-380–DC-449 (DC-31). Epic documents are authoritative for their detailed acceptance criteria; this index is not a claim that all features are fully decomposed or implementation-ready.\n\n- [DC-29 — Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md)\n- [DC-30 — Component library, EAGLE migration, and lifecycle intelligence](epics/DC-30-component-library-and-eagle-migration.md)
+## 4. Detailed user stories\n\nThe initial DC-01 through DC-28 story baseline is supplemented by dedicated epic documents. The current detailed story set includes DC-001–DC-259, DC-260–DC-299 (DC-29), and DC-300–DC-379 (DC-30), and DC-380–DC-449 (DC-31), DC-450–DC-509 (DC-32), DC-510–DC-579 (DC-33), and DC-580–DC-639 (DC-34). Epic documents are authoritative for their detailed acceptance criteria; this index is not a claim that all features are fully decomposed or implementation-ready.\n\n- [DC-29 — Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md)\n- [DC-30 — Component library, EAGLE migration, and lifecycle intelligence](epics/DC-30-component-library-and-eagle-migration.md)
 - [DC-31 — Shared interaction system and desktop workflow foundations](epics/DC-31-shared-interaction-system.md)\n- [Engineering standards](ENGINEERING_STANDARDS.md)
+- [DC-31 — Shared interaction system and desktop workflow foundations](epics/DC-31-shared-interaction-system.md)
+- [DC-32 — Schematic capture detailed workflows](epics/DC-32-schematic-capture-detailed-workflows.md)
+- [DC-33 — PCB layout, routing, and physical design](epics/DC-33-pcb-layout-routing-physical-design.md)
+- [DC-34 — Integrated IDE, firmware, and hardware bring-up](epics/DC-34-integrated-ide-firmware-bringup.md)
 
 ## DC-01 — Application shell and desktop UX
 
