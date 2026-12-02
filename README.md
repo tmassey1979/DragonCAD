@@ -112,3 +112,8 @@ The initial shell uses placeholder Command Center content. Workspace navigation 
 ## Naming
 
 The product name is **DragonCAD**. The repository and documentation use that spelling consistently.
+
+### Version control and collaboration
+
+- [Git-native history and collaboration epic (40 stories)](docs/epics/DC-29-git-native-history-and-collaboration.md)
+- [ADR-0003: Git-native project history architecture](docs/decisions/0003-git-native-history-and-collaboration.md)
