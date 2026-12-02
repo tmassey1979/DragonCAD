@@ -51,22 +51,24 @@ See [Architecture](docs/ARCHITECTURE.md) and [Design Principles](docs/DESIGN_PRI
 
 ## Status
 
-**Project stage: concept and foundation.**
+**Project stage: desktop shell foundation.**
 
-This repository currently establishes product intent, architecture principles, workspace boundaries, AI behavior goals, and a phased roadmap. It does not yet claim a working CAD engine, feature parity with EAGLE, live supplier integrations, or production-ready manufacturing workflows.
+The repository now contains an initial Avalonia desktop application scaffold with DragonCAD visual tokens, workspace navigation, a Command Center landing screen, and a contextual Engineering Agent placeholder. This is an early UI foundation—not yet a functional CAD editor.
 
-Implementation should proceed through small, testable increments. The first technical milestone is a cross-platform desktop shell and a versioned project model, followed by the foundational electronics data model and schematic workflow.
+The application has not yet been built or runtime-verified on Windows, Linux, or macOS. Project persistence, docking, real project-backed status, the schematic/PCB engine, and AI integration remain future work. No EAGLE feature parity, live supplier integration, or production-ready manufacturing capability is claimed.
+
+The next milestone is to validate the shell on all three desktop platforms, then establish the versioned project model and first schematic workflow.
 
 ## Proposed top-level structure
 
 ```text
 DragonCAD/
 ├── docs/
-│   ├── architecture/
 │   ├── decisions/
-│   ├── product/
-│   └── roadmap/
+│   ├── UI_FOUNDATION.md
+│   └── product/ (product and design documents)
 ├── src/
+│   └── DragonCAD.App/       # Avalonia desktop shell
 ├── tests/
 ├── samples/
 └── tools/
@@ -84,8 +86,20 @@ The detailed module boundaries will be refined as implementation begins. Avoid c
 6. Clear distinction between verified facts, estimates, forecasts, and live supplier data.
 7. Extensible architecture without sacrificing a cohesive user experience.
 
+## Running the desktop shell
+
+Prerequisites: .NET 10 SDK.
+
+```bash
+dotnet restore DragonCAD.sln
+dotnet run --project src/DragonCAD.App/DragonCAD.App.csproj
+```
+
+The initial shell uses placeholder Command Center content. Workspace navigation is present as a UI scaffold; most workspace destinations are not implemented yet.
+
 ## Documentation
 
+- [UI Foundation](docs/UI_FOUNDATION.md)
 - [Product Vision](docs/PRODUCT_VISION.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Design Principles](docs/DESIGN_PRINCIPLES.md)
