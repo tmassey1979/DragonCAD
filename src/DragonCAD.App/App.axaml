@@ -1,0 +1,19 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="DragonCAD.App.App"
+             RequestedThemeVariant="Dark">
+  <Application.Styles>
+    <FluentTheme />
+  </Application.Styles>
+  <Application.Resources>
+    <SolidColorBrush x:Key="Dragon.Background" Color="#10151C" />
+    <SolidColorBrush x:Key="Dragon.Surface" Color="#171F29" />
+    <SolidColorBrush x:Key="Dragon.SurfaceRaised" Color="#202B38" />
+    <SolidColorBrush x:Key="Dragon.Border" Color="#2C3948" />
+    <SolidColorBrush x:Key="Dragon.Text" Color="#E8EEF5" />
+    <SolidColorBrush x:Key="Dragon.Muted" Color="#91A0B2" />
+    <SolidColorBrush x:Key="Dragon.Accent" Color="#39C6B0" />
+    <SolidColorBrush x:Key="Dragon.Blue" Color="#63A9F5" />
+    <SolidColorBrush x:Key="Dragon.Warning" Color="#E9B86A" />
+  </Application.Resources>
+</Application>
