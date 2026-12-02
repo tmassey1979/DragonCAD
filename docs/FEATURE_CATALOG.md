@@ -81,3 +81,24 @@ This catalog is the navigation-level inventory of product capability. The canoni
 - Atomic domain commands, undo/redo grouping, properties inspector, inline/multi-edit, validation, notifications, task center, confirmation policies, empty/loading/error states, search/filter/sort, safe bulk operations.
 - Focus, tabs, docking, breadcrumbs, recent/favorite navigation, cross-probing, synchronized multi-view, workspace layouts.
 - Accessibility primitives, high-DPI scaling, reduced motion, input profiles, privacy-aware diagnostics, reusable interaction conformance tests.
+
+
+## Detailed schematic workflows
+- Schematic document/sheet lifecycle, hierarchy, reusable blocks, variants, multi-channel designs, page setup, compare and print preview.
+- Component/gate placement, annotation, fields, attributes, population variants, pin/gate swaps.
+- Wire authoring, junctions/crossings, bend editing, labels/scopes, buses, aliases, no-connect, net classes, differential pairs, net ties.
+- Graphics/notes, cross references, datasheet links, calculation blocks, search, connectivity tracing, cross-probing, cleanup.
+- Netlist, BOM, PDF/vector output, schematic-to-PCB consistency, EAGLE migration validation, review/release packages.
+## Detailed PCB workflows
+- Board outline/regions, layer stackup, origins, constraints profiles, board variants, flex/rigid-flex.
+- Footprint placement/transforms, grouping, height/edge/thermal/mechanical constraints, 3D and enclosure checks.
+- Interactive routing, width/impedance, vias, push-and-shove, differential pairs, length tuning, ratsnest, autorouter, high-speed topology.
+- Copper zones/fill/priority/islands/thermals/planes/stitching; clearance/drill/mask/keepout/waiver rules.
+- 3D review, panelization, compare, cleanup, cross-probe, EAGLE/interchange migration, fabrication/assembly preflight and outputs, release baselines.
+## Integrated IDE and firmware workflows
+- Firmware project association, source tree, multi-file editor, editing/navigation, search/replace, snippets, formatting and profiles.
+- Language server, diagnostics, completion, references, safe rename/refactor, hardware-symbol links.
+- Toolchain profiles, build tasks/configurations/matrices, artifacts, reproducibility, package/dependency management, adapters.
+- Integrated terminal, serial monitor/plotting, device discovery, flash/verify, debug, reset/boot, multi-device sessions.
+- Hardware pin mapping, peripheral checks, test plans/automation, fixture integration, logs, HIL orchestration, update/diagnostics packages.
+- Git review, task presets, automation, script sandboxing, extension APIs/trust, remote development, AI code proposals, firmware release baseline.
