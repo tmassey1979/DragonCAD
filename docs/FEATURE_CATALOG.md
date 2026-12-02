@@ -71,3 +71,13 @@ This catalog is the navigation-level inventory of product capability. The canoni
 - Manufacturer and supplier identity resolution; orderable packaging variants; timestamped price/stock/lead-time offers; approved alternates with compatibility evidence; PCN/EOL and supply risk; purchase readiness.
 - EAGLE .lbr research and migration: symbols, pins, gates, packages, devices, technologies, attributes, connect mappings, metadata, batch import, staging, reports, regression corpus, licensing/provenance. Additional EDA adapters each require independent support matrices.
 - Fast parametric search, unified component detail, preview-before-place, library drag/drop, favorites/collections, revision impact review.
+
+
+## Shared interaction foundations
+- Unified selection and hit testing; click, box, lasso, query, saved selection, lock/hide/isolation, overlap cycling, hierarchy/connectivity navigation.
+- Typed drag sessions, preview/target negotiation, move/copy/duplicate, rotate/mirror, align/distribute, reorder/reparent, cross-document and file drops, library placement, production allocation, auto-scroll, modifiers, touch/stylus, keyboard and accessibility alternatives.
+- Canvas pan/zoom/fit, grid/snap, guides, exact coordinate entry, measurement, layer visibility, viewport history.
+- Typed clipboard, cut/copy/paste, interoperability; command registry, context menus, shortcut manager, command search, repeat and macro recording.
+- Atomic domain commands, undo/redo grouping, properties inspector, inline/multi-edit, validation, notifications, task center, confirmation policies, empty/loading/error states, search/filter/sort, safe bulk operations.
+- Focus, tabs, docking, breadcrumbs, recent/favorite navigation, cross-probing, synchronized multi-view, workspace layouts.
+- Accessibility primitives, high-DPI scaling, reduced motion, input profiles, privacy-aware diagnostics, reusable interaction conformance tests.
