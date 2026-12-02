@@ -118,3 +118,7 @@ The product name is **DragonCAD**. The repository and documentation use that spe
 - [Git-native history and collaboration epic (40 stories)](docs/epics/DC-29-git-native-history-and-collaboration.md)
 - [ADR-0003: Git-native project history architecture](docs/decisions/0003-git-native-history-and-collaboration.md)\n- [ADR-0004: Component library and migration architecture](docs/decisions/0004-component-library-and-migration.md)
 - [DC-31: Shared interaction system](docs/epics/DC-31-shared-interaction-system.md)
+- [DC-31 — Shared interaction system and desktop workflow foundations](epics/DC-31-shared-interaction-system.md)
+- [DC-32 — Schematic capture detailed workflows](epics/DC-32-schematic-capture-detailed-workflows.md)
+- [DC-33 — PCB layout, routing, and physical design](epics/DC-33-pcb-layout-routing-physical-design.md)
+- [DC-34 — Integrated IDE, firmware, and hardware bring-up](epics/DC-34-integrated-ide-firmware-bringup.md)
