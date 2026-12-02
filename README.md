@@ -106,6 +106,8 @@ The initial shell uses placeholder Command Center content. Workspace navigation 
 - [AI Engineering Agent](docs/AI_ENGINEERING_AGENT.md)
 - [Workspaces](docs/WORKSPACES.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Master Product Backlog — 259 user stories](docs/PRODUCT_BACKLOG.md)
+- [Feature Catalog](docs/FEATURE_CATALOG.md)
 
 ## Naming
 
