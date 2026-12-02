@@ -1,0 +1,63 @@
+# DragonCAD Feature Catalog
+
+This catalog is the navigation-level inventory of product capability. The canonical story IDs and acceptance criteria are in [PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md).
+
+## Product experience
+- Cross-platform desktop shell; workspace navigation; command palette; document tabs; dockable/floating panels; saved layouts; themes; keyboard shortcuts; global search; contextual properties; task progress; notifications; accessibility; localization; units; recent projects.
+- Command Center with project health, recent activity, milestones, open findings, release readiness, and task queue.
+- Product Studio for requirements, architecture, risk, decisions, revisions, variants, traceability, and change control.
+
+## Project and data foundation
+- Project creation, templates, open/save/Save As, autosave, crash recovery, native package, manifest, schema migrations, asset store, integrity checks, import/export, compare, archive/restore.
+- Stable IDs, shared product identity, revision graph, immutable releases, branches, change orders, approvals, audit history, downstream impact analysis.
+
+## Electronics CAD
+- Library model: symbols, devices, packages, footprints, pins, gates, pads, pin mapping, attributes, datasheets, lifecycle, revision pinning, import/export, governance.
+- Schematic: multi-sheet/hierarchical documents, grid, pan/zoom, selection, groups, place/move/copy/rotate/mirror, wires, junctions, labels, buses, power symbols, net classes, annotation, text/graphics, cross-probing, print/export.
+- Circuit intelligence: connectivity graph, netlist, ERC, severity, waivers, simulation adapters, SPICE models, plots.
+- PCB: board outline, layers/stackup, footprint placement, pads, tracks, vias, zones, copper pours, keepouts, airwires, manual routing, push/shove, differential pairs, length tuning, high-speed rules, autorouter, 3D preview, panelization, flex/HDI extensions.
+- Validation and CAM: DRC, schematic/board consistency, fabrication profiles, Gerber, Excellon, BOM, pick-and-place, assembly drawings, preflight, output manifests, variant outputs.
+- EAGLE compatibility: commands, shortcuts, scripts/ULP, libraries, file migration, ERC/DRC, CAM, printing, and task-based parity.
+
+## AI engineering
+- Project-aware Q&A; selection/document/project context; evidence citations; typed tool API; plans; proposals; diffs; validation; approval/reject/undo; schematic generation/editing; component selection; placement/routing assistance; error explanation; cross-domain impact; provider configuration; privacy controls; offline mode; evaluations; project-scoped memory.
+- AI mentor roles share the same project model; advice carries evidence, uncertainty, severity, and cross-domain effects.
+
+## Product and mechanical engineering
+- Requirements, subsystems, interfaces, power domains, risk register, architecture decisions, verification matrix, variants, 3D assets, enclosure fit, mounting/connector clearances, thermal/mechanical evidence, service constraints.
+
+## Firmware IDE
+- Source editor, syntax/language services, project association, toolchain profiles, build tasks, diagnostics, terminal, serial monitor, flashing/programming, debugging, hardware test automation, build artifacts, Git, reproducibility.
+
+## Supply chain and inventory
+- BOM normalization; MPN/manufacturer identity; internal SKU; supplier offers; price breaks; stock; MOQ; lead time; lifecycle; quote validity; source timestamps; approved alternates; supply risk; RFQ; quote comparison.
+- Inventory locations/bins; on-hand/reserved/available/quarantine/in-transit; receiving; lot tracking; issue/return; cycle counts; adjustments; reorder planning; purchase orders; returns; stock aging; valuation separation.
+
+## Production and quality
+- Released manufacturing package; work orders; routings; operations; work centers; calendars; capacity; scheduling; material requirements; shortages; assembly instructions; operator reporting; partial builds; scrap/rework; outsourced operations; production dashboards.
+- Inspection plans; incoming/in-process/final checks; test procedures; measurements; nonconformance; CAPA; calibration; serial/lot genealogy; field returns.
+
+## Business Studio
+- BOM/fabrication/assembly/packaging/landed cost; quantity scenarios; MOQ and setup; yield/scrap/rework; lead time; unit economics; pricing; channel fees; discounts; fulfillment; returns; warranty; support; marketing CAC; demand; sell-through; inventory exposure; cash requirements; replenishment.
+- Sales/order metrics; ASP; channel mix; refunds; revenue; COGS; gross profit; contribution; operating expenses; EBITDA/operating/net income; cash flow; runway; working capital; AR/AP; valuation; dilution; funding; use of funds; investor reports.
+- Market/customer research; personas; competitor analysis; TAM/SAM/SOM; interviews; surveys; landing pages; preorder validation; positioning; messaging; SEO/content/social/email/creator/ads; launch plan; campaign metrics; readiness.
+
+## Mentors, automation, collaboration
+- Electronics, product, manufacturing, business, and marketing mentors; contextual reviews; recommendations; cross-functional review; decision history.
+- Command/script interface; plugin API/catalog; EAGLE ULP migration; event hooks; automation rules.
+- Local-first editing; optional shared projects; collaboration; conflict resolution; comments; review threads; roles and permissions.
+
+## Platform operations
+- Provider adapter framework; Git; supplier/fabricator; cloud storage; issue tracker; accounting/e-commerce adapters.
+- Secret storage; privacy/data boundaries; threat model; safe archive extraction; permission enforcement; backup/restore; security updates; opt-in telemetry.
+- Performance budgets; large-project rendering; geometry determinism; crash diagnostics; accessibility; high-DPI; localization.
+- Onboarding; tutorials; contextual help; migration guide; engineering references; sample gallery.
+- CI; cross-platform packaging; signing/notarization; update channels; support bundles; feature flags; compatibility policy.
+
+## Explicitly not assumed
+- Cloud account required for local CAD.
+- AI is allowed to apply consequential design or purchasing changes without approval.
+- Supplier stock/pricing is accurate without source and retrieval timestamp.
+- A supplier API, quote API, or legacy file format is supported before a working adapter and tests exist.
+- EAGLE feature parity is complete before the reference research matrix is complete.
+- Business forecasts are accounting actuals or investment advice.
