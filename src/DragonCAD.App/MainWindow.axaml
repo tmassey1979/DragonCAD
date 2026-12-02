@@ -1,0 +1,265 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="DragonCAD.App.MainWindow"
+        Title="DragonCAD"
+        Width="1440" Height="900"
+        MinWidth="1100" MinHeight="700"
+        Background="{DynamicResource Dragon.Background}"
+        Foreground="{DynamicResource Dragon.Text}">
+  <Grid RowDefinitions="64,*" ColumnDefinitions="236,*,310">
+    <!-- Application header -->
+    <Border Grid.Row="0" Grid.ColumnSpan="3"
+            Background="#141C25"
+            BorderBrush="{DynamicResource Dragon.Border}"
+            BorderThickness="0,0,0,1">
+      <Grid ColumnDefinitions="236,*,Auto" Margin="18,0">
+        <StackPanel Orientation="Horizontal" Spacing="11" VerticalAlignment="Center">
+          <Border Width="34" Height="34" CornerRadius="9" Background="#1D756D">
+            <TextBlock Text="D" FontSize="21" FontWeight="Bold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+          <StackPanel Spacing="0" VerticalAlignment="Center">
+            <TextBlock Text="DragonCAD" FontSize="17" FontWeight="Bold" />
+            <TextBlock Text="ENGINEERING WORKSPACE" FontSize="9"
+                       Foreground="{DynamicResource Dragon.Muted}" />
+          </StackPanel>
+        </StackPanel>
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10"
+                    VerticalAlignment="Center">
+          <TextBlock Text="PROJECT" FontSize="10"
+                     Foreground="{DynamicResource Dragon.Muted}"
+                     VerticalAlignment="Center" />
+          <Button Content="DragonCAD Demo  ▾" Padding="12,6"
+                  Background="{DynamicResource Dragon.SurfaceRaised}" />
+          <Border Background="#173A37" CornerRadius="5" Padding="8,4">
+            <TextBlock Text="LOCAL WORKSPACE" FontSize="9"
+                       Foreground="#72DCCB" />
+          </Border>
+        </StackPanel>
+        <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="12"
+                    VerticalAlignment="Center">
+          <Button Content="⌕  Search" Padding="12,6" />
+          <Button Content="?" Width="32" Height="32" />
+          <Border Width="30" Height="30" CornerRadius="15" Background="#34465A">
+            <TextBlock Text="TM" FontSize="10" FontWeight="Bold"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <!-- Workspace navigation -->
+    <Border Grid.Row="1" Grid.Column="0"
+            Background="#141C25"
+            BorderBrush="{DynamicResource Dragon.Border}"
+            BorderThickness="0,0,1,0">
+      <DockPanel Margin="12,18">
+        <StackPanel DockPanel.Dock="Top" Spacing="5">
+          <TextBlock Text="WORKSPACES" FontSize="10" FontWeight="Bold"
+                     Foreground="{DynamicResource Dragon.Muted}"
+                     Margin="10,4,0,12" />
+          <Button Tag="Command Center" Click="Navigate"
+                  Classes="nav-active" Content="⌂   Command Center"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Electronics CAD" Click="Navigate"
+                  Content="⌘   Electronics CAD"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Product Studio" Click="Navigate"
+                  Content="◇   Product Studio"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="IDE &amp; Firmware" Click="Navigate"
+                  Content="&lt;/&gt;   IDE &amp; Firmware"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Production" Click="Navigate"
+                  Content="▤   Production"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Inventory &amp; Sourcing" Click="Navigate"
+                  Content="▦   Inventory &amp; Sourcing"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Business Studio" Click="Navigate"
+                  Content="◫   Business Studio"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+          <Button Tag="Mentors" Click="Navigate"
+                  Content="✧   Mentors"
+                  HorizontalContentAlignment="Left" Padding="12,10" />
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom" Spacing="8">
+          <Border Height="1" Background="{DynamicResource Dragon.Border}"
+                  Margin="4,8" />
+          <Button Content="⚙   Settings" HorizontalContentAlignment="Left"
+                  Padding="12,10" />
+          <TextBlock Text="CONCEPT SHELL  ·  0.1"
+                     FontSize="9" Foreground="{DynamicResource Dragon.Muted}"
+                     Margin="10,8,0,0" />
+        </StackPanel>
+      </DockPanel>
+    </Border>
+
+    <!-- Main workspace surface -->
+    <ScrollViewer Grid.Row="1" Grid.Column="1">
+      <StackPanel Margin="30,26" Spacing="22">
+        <StackPanel Spacing="6">
+          <TextBlock x:Name="WorkspaceEyebrow" Text="OVERVIEW"
+                     FontSize="10" FontWeight="Bold"
+                     Foreground="{DynamicResource Dragon.Accent}" />
+          <TextBlock x:Name="WorkspaceTitle" Text="Command Center"
+                     FontSize="29" FontWeight="SemiBold" />
+          <TextBlock x:Name="WorkspaceSubtitle"
+                     Text="Your product engineering work, connected in one place."
+                     FontSize="13" Foreground="{DynamicResource Dragon.Muted}" />
+        </StackPanel>
+
+        <Border Background="#17252C" BorderBrush="#28534E"
+                BorderThickness="1" CornerRadius="10" Padding="18">
+          <Grid ColumnDefinitions="*,Auto">
+            <StackPanel Spacing="7">
+              <TextBlock Text="WELCOME TO DRAGONCAD"
+                         FontSize="10" FontWeight="Bold"
+                         Foreground="#72DCCB" />
+              <TextBlock Text="From first circuit to finished product."
+                         FontSize="20" FontWeight="SemiBold" />
+              <TextBlock Text="Design, validate, build, and improve hardware with one connected engineering model."
+                         TextWrapping="Wrap" FontSize="12"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <Button Content="Open Electronics CAD  →"
+                      HorizontalAlignment="Left" Margin="0,8,0,0"
+                      Click="OpenElectronics"
+                      Background="#236D65" />
+            </StackPanel>
+            <Border Grid.Column="1" Width="104" Height="104"
+                    CornerRadius="52" Background="#1D3B40"
+                    BorderBrush="#347E75" BorderThickness="1"
+                    VerticalAlignment="Center">
+              <TextBlock Text="D" FontSize="58" FontWeight="Light"
+                         Foreground="#72DCCB"
+                         HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+          </Grid>
+        </Border>
+
+        <Grid ColumnDefinitions="*,*,*" ColumnSpacing="12">
+          <Border Background="{DynamicResource Dragon.Surface}"
+                  BorderBrush="{DynamicResource Dragon.Border}"
+                  BorderThickness="1" CornerRadius="9" Padding="15">
+            <StackPanel Spacing="8">
+              <TextBlock Text="ENGINEERING" FontSize="10"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="CAD foundation" FontSize="17" FontWeight="SemiBold" />
+              <TextBlock Text="Schematic and PCB workspaces are next."
+                         FontSize="11" TextWrapping="Wrap"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="IN DESIGN" FontSize="9"
+                         Foreground="{DynamicResource Dragon.Accent}" />
+            </StackPanel>
+          </Border>
+          <Border Grid.Column="1" Background="{DynamicResource Dragon.Surface}"
+                  BorderBrush="{DynamicResource Dragon.Border}"
+                  BorderThickness="1" CornerRadius="9" Padding="15">
+            <StackPanel Spacing="8">
+              <TextBlock Text="AI ENGINEERING" FontSize="10"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="Model-aware agent" FontSize="17" FontWeight="SemiBold" />
+              <TextBlock Text="Structured proposals, validation, and review."
+                         FontSize="11" TextWrapping="Wrap"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="PLANNED" FontSize="9"
+                         Foreground="{DynamicResource Dragon.Warning}" />
+            </StackPanel>
+          </Border>
+          <Border Grid.Column="2" Background="{DynamicResource Dragon.Surface}"
+                  BorderBrush="{DynamicResource Dragon.Border}"
+                  BorderThickness="1" CornerRadius="9" Padding="15">
+            <StackPanel Spacing="8">
+              <TextBlock Text="PRODUCT LIFECYCLE" FontSize="10"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="Design to production" FontSize="17" FontWeight="SemiBold" />
+              <TextBlock Text="BOM, sourcing, work orders, and costing."
+                         FontSize="11" TextWrapping="Wrap"
+                         Foreground="{DynamicResource Dragon.Muted}" />
+              <TextBlock Text="PLANNED" FontSize="9"
+                         Foreground="{DynamicResource Dragon.Warning}" />
+            </StackPanel>
+          </Border>
+        </Grid>
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+          <Border Background="{DynamicResource Dragon.Surface}"
+                  BorderBrush="{DynamicResource Dragon.Border}"
+                  BorderThickness="1" CornerRadius="9" Padding="17">
+            <StackPanel Spacing="12">
+              <TextBlock Text="RECENT ACTIVITY" FontSize="11" FontWeight="Bold" />
+              <TextBlock Text="Project workspace initialized"
+                         FontSize="12" />
+              <TextBlock Text="Product vision and architecture documented"
+                         FontSize="12" />
+              <TextBlock Text="Desktop shell foundation added"
+                         FontSize="12" />
+            </StackPanel>
+          </Border>
+          <Border Grid.Column="1" Background="{DynamicResource Dragon.Surface}"
+                  BorderBrush="{DynamicResource Dragon.Border}"
+                  BorderThickness="1" CornerRadius="9" Padding="17">
+            <StackPanel Spacing="12">
+              <TextBlock Text="NEXT MILESTONES" FontSize="11" FontWeight="Bold" />
+              <TextBlock Text="01  Project model and persistence" FontSize="12" />
+              <TextBlock Text="02  Schematic canvas and editing" FontSize="12" />
+              <TextBlock Text="03  Logical circuit and connectivity" FontSize="12" />
+            </StackPanel>
+          </Border>
+        </Grid>
+      </StackPanel>
+    </ScrollViewer>
+
+    <!-- Context / assistant panel -->
+    <Border Grid.Row="1" Grid.Column="2"
+            Background="#141C25"
+            BorderBrush="{DynamicResource Dragon.Border}"
+            BorderThickness="1,0,0,0">
+      <StackPanel Margin="18,24" Spacing="15">
+        <Grid ColumnDefinitions="*,Auto">
+          <TextBlock Text="ENGINEERING AGENT" FontSize="10"
+                     FontWeight="Bold" Foreground="{DynamicResource Dragon.Muted}" />
+          <Border Grid.Column="1" Background="#263A3B" CornerRadius="8"
+                  Padding="7,3">
+            <TextBlock Text="CONCEPT" FontSize="9" Foreground="#72DCCB" />
+          </Border>
+        </Grid>
+        <Border Background="{DynamicResource Dragon.SurfaceRaised}"
+                CornerRadius="9" Padding="14">
+          <StackPanel Spacing="9">
+            <TextBlock Text="✧  Ready when you are"
+                       FontSize="14" FontWeight="SemiBold" />
+            <TextBlock Text="The agent will work with your actual project model, propose changes, run checks, and show you what will change before approval."
+                       TextWrapping="Wrap" FontSize="11"
+                       Foreground="{DynamicResource Dragon.Muted}" />
+          </StackPanel>
+        </Border>
+        <TextBlock Text="PROJECT HEALTH" FontSize="10" FontWeight="Bold"
+                   Foreground="{DynamicResource Dragon.Muted}" />
+        <StackPanel Spacing="9">
+          <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Text="Project model" FontSize="11" />
+            <TextBlock Grid.Column="1" Text="Not initialized"
+                       FontSize="10" Foreground="{DynamicResource Dragon.Muted}" />
+          </Grid>
+          <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Text="Schematic checks" FontSize="11" />
+            <TextBlock Grid.Column="1" Text="—"
+                       FontSize="10" Foreground="{DynamicResource Dragon.Muted}" />
+          </Grid>
+          <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Text="PCB checks" FontSize="11" />
+            <TextBlock Grid.Column="1" Text="—"
+                       FontSize="10" Foreground="{DynamicResource Dragon.Muted}" />
+          </Grid>
+        </StackPanel>
+        <Border Height="1" Background="{DynamicResource Dragon.Border}" />
+        <TextBlock Text="DESIGN NOTE" FontSize="10" FontWeight="Bold"
+                   Foreground="{DynamicResource Dragon.Muted}" />
+        <TextBlock Text="This is the application shell. Engineering status will be driven by real project data as the domain model is implemented."
+                   FontSize="11" TextWrapping="Wrap"
+                   Foreground="{DynamicResource Dragon.Muted}" />
+      </StackPanel>
+    </Border>
+  </Grid>
+</Window>
