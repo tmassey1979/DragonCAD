@@ -1,7 +1,7 @@
 # DragonCAD Product Backlog — Master Story Map
 
 - **Status:** Baseline product backlog; discovery and acceptance criteria are intentionally iterative
-- **Version:** 0.1
+- **Version:** 0.2
 - **Date:** 2026-12-02
 - **Authority:** This document is the canonical story map until work is migrated into tracked GitHub issues.
 - **Scope rule:** A feature is not considered covered merely because an epic mentions it. Each numbered story below is an independently deliverable outcome with observable acceptance criteria.
@@ -86,11 +86,11 @@ A story is done only when:
 | DC-25 | Security, privacy, backup, and recovery | P0 | DC-02 |
 | DC-26 | Performance, reliability, accessibility, and localization | P0 | DC-01 |
 | DC-27 | Documentation, onboarding, and learning | P1 | DC-01 |
-| DC-28 | Release engineering, packaging, and support | P0 | DC-01 |
+| DC-28 | Release engineering, packaging, and support | P0 | DC-01 |\n| DC-29 | Git-native history and collaboration | P0 | DC-02, DC-03 |\n| DC-30 | Component library, EAGLE migration, and lifecycle intelligence | P0 | DC-02, DC-03, DC-04, DC-14 |
 
 ---
 
-## 4. Detailed user stories
+## 4. Detailed user stories\n\nThe initial DC-01 through DC-28 story baseline is supplemented by dedicated epic documents. The current detailed story set includes DC-001–DC-259, DC-260–DC-299 (DC-29), and DC-300–DC-379 (DC-30). Epic documents are authoritative for their detailed acceptance criteria; this index is not a claim that all features are fully decomposed or implementation-ready.\n\n- [DC-29 — Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md)\n- [DC-30 — Component library, EAGLE migration, and lifecycle intelligence](epics/DC-30-component-library-and-eagle-migration.md)\n- [Engineering standards](ENGINEERING_STANDARDS.md)
 
 ## DC-01 — Application shell and desktop UX
 
