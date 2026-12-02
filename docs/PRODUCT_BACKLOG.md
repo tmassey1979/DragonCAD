@@ -87,10 +87,12 @@ A story is done only when:
 | DC-26 | Performance, reliability, accessibility, and localization | P0 | DC-01 |
 | DC-27 | Documentation, onboarding, and learning | P1 | DC-01 |
 | DC-28 | Release engineering, packaging, and support | P0 | DC-01 |\n| DC-29 | Git-native history and collaboration | P0 | DC-02, DC-03 |\n| DC-30 | Component library, EAGLE migration, and lifecycle intelligence | P0 | DC-02, DC-03, DC-04, DC-14 |
+| DC-31 | Shared interaction system and desktop workflow foundations | P0 | DC-01, DC-02, DC-03, DC-29 |
 
 ---
 
-## 4. Detailed user stories\n\nThe initial DC-01 through DC-28 story baseline is supplemented by dedicated epic documents. The current detailed story set includes DC-001–DC-259, DC-260–DC-299 (DC-29), and DC-300–DC-379 (DC-30). Epic documents are authoritative for their detailed acceptance criteria; this index is not a claim that all features are fully decomposed or implementation-ready.\n\n- [DC-29 — Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md)\n- [DC-30 — Component library, EAGLE migration, and lifecycle intelligence](epics/DC-30-component-library-and-eagle-migration.md)\n- [Engineering standards](ENGINEERING_STANDARDS.md)
+## 4. Detailed user stories\n\nThe initial DC-01 through DC-28 story baseline is supplemented by dedicated epic documents. The current detailed story set includes DC-001–DC-259, DC-260–DC-299 (DC-29), and DC-300–DC-379 (DC-30), and DC-380–DC-449 (DC-31). Epic documents are authoritative for their detailed acceptance criteria; this index is not a claim that all features are fully decomposed or implementation-ready.\n\n- [DC-29 — Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md)\n- [DC-30 — Component library, EAGLE migration, and lifecycle intelligence](epics/DC-30-component-library-and-eagle-migration.md)
+- [DC-31 — Shared interaction system and desktop workflow foundations](epics/DC-31-shared-interaction-system.md)\n- [Engineering standards](ENGINEERING_STANDARDS.md)
 
 ## DC-01 — Application shell and desktop UX
 
