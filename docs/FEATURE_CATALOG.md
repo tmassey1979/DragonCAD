@@ -61,3 +61,13 @@ This catalog is the navigation-level inventory of product capability. The canoni
 - A supplier API, quote API, or legacy file format is supported before a working adapter and tests exist.
 - EAGLE feature parity is complete before the reference research matrix is complete.
 - Business forecasts are accounting actuals or investment advice.
+
+
+## Component library — a core product pillar
+- Stable component identities and revision-pinned library items; project/user/organization/vendor/built-in library scopes; governance, review, quality dashboards, deduplication, and dependency impact.
+- Logical component, device/technology variant, symbol, pin, gate/unit, package, footprint, pad, pin-to-pad mapping, electrical parameters, timing characteristics, thermal data, simulation models, mechanical models, manufacturer MPN, orderable packaging SKU, supplier SKU, supplier offer, and lifecycle records are distinct linked entities.
+- Symbol/pin/gate editor; package/footprint/pad editor; multi-gate devices; pin/gate swapping; hidden/supply pins; explicit electrical pin types; package and footprint variants; 3D models.
+- Datasheet evidence links, unit-aware min/typ/max values, test conditions, timing tables/diagrams, AI-assisted extraction with human verification, SPICE/IBIS model support, parametric comparison.
+- Manufacturer and supplier identity resolution; orderable packaging variants; timestamped price/stock/lead-time offers; approved alternates with compatibility evidence; PCN/EOL and supply risk; purchase readiness.
+- EAGLE .lbr research and migration: symbols, pins, gates, packages, devices, technologies, attributes, connect mappings, metadata, batch import, staging, reports, regression corpus, licensing/provenance. Additional EDA adapters each require independent support matrices.
+- Fast parametric search, unified component detail, preview-before-place, library drag/drop, favorites/collections, revision impact review.
