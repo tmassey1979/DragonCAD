@@ -19,14 +19,21 @@ This roadmap is a proposed sequence, not a promise of dates. Each phase should p
 
 **Goal:** open a project and navigate a useful cross-platform application shell.
 
-- Avalonia desktop shell for Windows, Linux, and macOS.
-- Project create/open/save workflow.
-- Versioned project manifest and stable object IDs.
-- Theme, navigation, command palette, and docking foundation.
-- Logging, diagnostics, and automated build pipeline.
-- Initial sample project and cross-platform smoke tests.
+**Initial shell scaffold added:**
+- Avalonia desktop application project and solution.
+- Dark Fluent theme foundation and DragonCAD resource tokens.
+- Shared application header and workspace navigation.
+- Command Center landing screen and contextual Engineering Agent placeholder.
+- Initial UI foundation documentation and desktop framework decision record.
 
-**Exit criteria:** create, save, close, and reopen a sample project on all three desktop platforms.
+**Remaining work:**
+- Build and run verification on Windows, Linux, and macOS.
+- Theme switching, accessibility, keyboard navigation, and command palette.
+- Dockable document/tool panels and layout persistence.
+- Project create/open/save workflow and versioned project manifest.
+- Logging, diagnostics, automated build pipeline, and sample project.
+
+**Exit criteria:** create, save, close, and reopen a sample project on all three desktop platforms, with a usable and verified shell.
 
 ## Phase 2 — Electronics domain and schematic MVP
 
