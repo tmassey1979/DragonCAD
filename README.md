@@ -106,8 +106,8 @@ The initial shell uses placeholder Command Center content. Workspace navigation 
 - [AI Engineering Agent](docs/AI_ENGINEERING_AGENT.md)
 - [Workspaces](docs/WORKSPACES.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Master Product Backlog — 259 user stories](docs/PRODUCT_BACKLOG.md)
-- [Feature Catalog](docs/FEATURE_CATALOG.md)
+- [Master Product Backlog and Story Map](docs/PRODUCT_BACKLOG.md)
+- [Feature Catalog](docs/FEATURE_CATALOG.md)\n- [Engineering Standards — SOLID, Clean Code, architecture, testing, security](docs/ENGINEERING_STANDARDS.md)\n- [DC-30 — Component Library and EAGLE Migration (80 stories)](docs/epics/DC-30-component-library-and-eagle-migration.md)
 
 ## Naming
 
