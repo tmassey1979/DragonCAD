@@ -792,3 +792,12 @@ These are deliberate decisions to resolve with a short research spike or archite
 - Record intentional exclusions and deferred features rather than silently dropping them.
 - Update the epic index, dependency sequence, and feature catalog when scope changes.
 - Before calling the backlog exhaustive, complete the EAGLE research track and review every workspace with representative users.
+
+
+## Epic index update — DC-29
+
+| Epic | Area | Priority | Main dependency |
+|---|---|---:|---|
+| DC-29 | Git-native project history and collaboration (DC-260–DC-299) | P0 | DC-02, DC-03 |
+
+Full story set: [DC-29 Git-native history and collaboration](epics/DC-29-git-native-history-and-collaboration.md). Architecture: [ADR-0003](decisions/0003-git-native-history-and-collaboration.md).
