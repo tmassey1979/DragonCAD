@@ -116,4 +116,4 @@ The product name is **DragonCAD**. The repository and documentation use that spe
 ### Version control and collaboration
 
 - [Git-native history and collaboration epic (40 stories)](docs/epics/DC-29-git-native-history-and-collaboration.md)
-- [ADR-0003: Git-native project history architecture](docs/decisions/0003-git-native-history-and-collaboration.md)
+- [ADR-0003: Git-native project history architecture](docs/decisions/0003-git-native-history-and-collaboration.md)\n- [ADR-0004: Component library and migration architecture](docs/decisions/0004-component-library-and-migration.md)
